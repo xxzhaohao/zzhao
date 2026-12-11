@@ -3,14 +3,14 @@
    ===================================== */
 
 :root {
-    --bg: #10110f;
-    --panel: #181a17; 
-    --panel-2: #20231e;
-    --text: #f4f2e9;
-    --muted: #a4a99d;
-    --line: #393d35;
-    --lime: #c8ff3d;
-    --red: #ff4f6d;
+    --bg: #002FA7;
+    --panel: #002585;
+    --panel-2: #001F70;
+    --text: #FFD54A;
+    --muted: #FFE58A;
+    --line: #5274D1;
+    --lime: #FFD54A;
+    --red: #FFD54A;
     --ease: cubic-bezier(.2, .75, .25, 1);
 }
 
@@ -27,13 +27,7 @@ body {
     margin: 0;
     padding: 0 7%;
 
-    background:
-        radial-gradient(
-            ellipse at 85% 8%,
-            rgba(200, 255, 61, .07),
-            transparent 27rem
-        ),
-        var(--bg);
+    background: var(--bg);
 
     color: var(--text);
     font-family: Arial, Helvetica, sans-serif;
@@ -1005,4 +999,92 @@ footer a {
         animation-iteration-count: 1 !important;
         transition-duration: .01ms !important;
     }
+}
+
+/* Klein Blue & Glaze Yellow typography */
+
+.intro,
+.about-text h2,
+.about-text p:not(.section-label),
+.section-label,
+.card-top,
+.interest-detail p:last-child,
+.reflection-entry p:last-child,
+.week5-content > p,
+.week6-content > p {
+    color: var(--text);
+}
+
+.card-symbol {
+    color: var(--text);
+}
+
+.hero-index {
+    color: rgba(255, 213, 74, 0.13);
+}
+
+.status-dot {
+    box-shadow: 0 0 12px rgba(255, 213, 74, 0.55);
+}
+
+.close-viewer {
+    color: var(--text);
+}
+/* Interests card colours */
+
+.photography::before,
+.music::before,
+.football::before,
+.travel::before {
+    background: linear-gradient(
+        135deg,
+        #0039C6,
+        #001F70 75%
+    );
+}
+
+.interest-card:hover {
+    border-color: var(--lime);
+}
+
+.interest-grid.has-active .interest-card.is-active {
+    background-color: var(--panel-2);
+}
+/* Weekly Reflections - Original colours */
+
+#reflections {
+    --bg: #10110f;
+    --text: #f4f2e9;
+    --lime: #c8ff3d;
+    --muted: #a4a99d;
+    --line: #393d35;
+
+    background: var(--bg);
+    color: var(--text);
+
+    box-shadow: 0 0 0 100vmax var(--bg);
+    clip-path: inset(0 -100vmax);
+}
+
+/* Main heading */
+
+#reflections h2 {
+    color: var(--text);
+}
+
+#reflections h2 span {
+    color: var(--lime);
+}
+
+/* Section label and week numbers */
+
+#reflections .section-label,
+#reflections .reflection-week {
+    color: var(--lime);
+}
+
+/* Reflection text */
+
+#reflections .reflection-entry p:not(.reflection-week) {
+    color: var(--text);
 }
